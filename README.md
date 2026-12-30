@@ -87,14 +87,14 @@
 
 <div align="center">
 
-<img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fsearch%2Fcommits%3Fq%3Dauthor%3AAadarsh225%26per_page%3D1&query=%24.total_count&label=Total%20commits&style=for-the-badge&color=BF91F3&labelColor=1A1B27" alt="Total commits" />
+<a href="https://github.com/search?q=author%3AAadarsh225&type=commits"><img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fsearch%2Fcommits%3Fq%3Dauthor%3AAadarsh225%26per_page%3D1&query=%24.total_count&label=Total%20commits&style=for-the-badge&color=BF91F3&labelColor=1A1B27" alt="Total commits" /></a>
 <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2FAadarsh225&query=%24.public_repos&label=Repositories&style=for-the-badge&color=BF91F3&labelColor=1A1B27" alt="Repositories" />
 <img src="https://img.shields.io/github/stars/Aadarsh225?affiliations=OWNER&label=Total%20stars&style=for-the-badge&color=BF91F3&labelColor=1A1B27" alt="Total stars" />
 <img src="https://img.shields.io/github/issues-search?query=author%3AAadarsh225%20type%3Apr&label=Pull%20requests&style=for-the-badge&color=BF91F3&labelColor=1A1B27" alt="Pull requests" />
 <img src="https://img.shields.io/github/issues-search?query=author%3AAadarsh225%20type%3Aissue&label=Issues&style=for-the-badge&color=BF91F3&labelColor=1A1B27" alt="Issues" />
 <img src="https://img.shields.io/github/followers/Aadarsh225?logo=github&label=Followers&style=for-the-badge&color=BF91F3&labelColor=1A1B27" alt="Followers" />
 
-<img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fstreak-stats.demolab.com%2F%3Fuser%3DAadarsh225%26type%3Djson&query=%24.totalContributions&label=Total%20contributions&style=for-the-badge&color=36BCF7&labelColor=1A1B27" alt="Total contributions" />
+<a href="https://github.com/Aadarsh225"><img src="https://img.shields.io/badge/dynamic/regex?url=https%3A%2F%2Fgithub.com%2Fusers%2FAadarsh225%2Fcontributions&search=(%5B%5Cd%2C%5D%2B)%5Cs%2Bcontributions%3F%5Cs%2Bin%5Cs%2Bthe%5Cs%2Blast%5Cs%2Byear&replace=%241&flags=s&label=Contributions%20in%20the%20last%20year&style=for-the-badge&color=36BCF7&labelColor=1A1B27" alt="Contributions in the last year" /></a>
 <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fstreak-stats.demolab.com%2F%3Fuser%3DAadarsh225%26type%3Djson&query=%24.currentStreak.length&label=Current%20streak&suffix=%20days&style=for-the-badge&color=36BCF7&labelColor=1A1B27" alt="Current streak" />
 <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fstreak-stats.demolab.com%2F%3Fuser%3DAadarsh225%26type%3Djson&query=%24.longestStreak.length&label=Longest%20streak&suffix=%20days&style=for-the-badge&color=36BCF7&labelColor=1A1B27" alt="Longest streak" />
 
