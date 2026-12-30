@@ -44,11 +44,13 @@
 <h3>📈 <a href="https://github.com/Aadarsh225/enterprise-sales-intelligence-platform">NexaSales</a></h3>
 <p>Sales platform for customers, orders, inventory and targets, with analytics, sales forecasting and churn risk.</p>
 <p><code>Next.js</code> <code>FastAPI</code> <code>PostgreSQL</code> <code>Docker</code> <code>Power BI</code></p>
+<p><a href="https://github.com/Aadarsh225/enterprise-sales-intelligence-platform/commits"><img src="https://img.shields.io/github/commit-activity/t/Aadarsh225/enterprise-sales-intelligence-platform?label=commits&color=36BCF7" alt="Number of commits" /></a></p>
 </td>
 <td width="50%" valign="top">
 <h3>🎬 <a href="https://github.com/Aadarsh225/Movie-Ticket-Booking-Web-Application">Movie Ticket Booking</a></h3>
 <p>Find films, pick cinema seats with double-booking protection and pay through a demo gateway, plus an admin dashboard.</p>
 <p><code>React</code> <code>Node.js</code> <code>Express</code> <code>PostgreSQL</code> <code>Clerk</code></p>
+<p><a href="https://github.com/Aadarsh225/Movie-Ticket-Booking-Web-Application/commits"><img src="https://img.shields.io/github/commit-activity/t/Aadarsh225/Movie-Ticket-Booking-Web-Application?label=commits&color=36BCF7" alt="Number of commits" /></a></p>
 </td>
 </tr>
 <tr>
@@ -56,11 +58,13 @@
 <h3>🍅 <a href="https://github.com/Aadarsh225/Tomato_Food_Ordering_Platform">Tomato</a></h3>
 <p>Food ordering for customers, restaurants, delivery agents and admins, with live order tracking on a map.</p>
 <p><code>React</code> <code>Express</code> <code>PostgreSQL</code> <code>Socket.IO</code> <code>Leaflet</code></p>
+<p><a href="https://github.com/Aadarsh225/Tomato_Food_Ordering_Platform/commits"><img src="https://img.shields.io/github/commit-activity/t/Aadarsh225/Tomato_Food_Ordering_Platform?label=commits&color=36BCF7" alt="Number of commits" /></a></p>
 </td>
 <td width="50%" valign="top">
 <h3>🩺 <a href="https://github.com/Aadarsh225/Diabetes-prediction_ML">Diabetes Risk Prediction</a></h3>
 <p>Screens for type-2 diabetes risk, explains each prediction and tracks a patient's results over time.</p>
 <p><code>Python</code> <code>Flask</code> <code>scikit-learn</code> <code>Pandas</code> <code>Gemini</code></p>
+<p><a href="https://github.com/Aadarsh225/Diabetes-prediction_ML/commits"><img src="https://img.shields.io/github/commit-activity/t/Aadarsh225/Diabetes-prediction_ML?label=commits&color=36BCF7" alt="Number of commits" /></a></p>
 </td>
 </tr>
 <tr>
@@ -68,11 +72,13 @@
 <h3>🤖 <a href="https://github.com/Aadarsh225/Jarvis">JARVIS</a></h3>
 <p>Windows desktop AI assistant you can talk or type to, designed around limited permissions.</p>
 <p><code>Python</code> <code>PySide6</code> <code>faster-whisper</code> <code>Gemini / Claude</code></p>
+<p><a href="https://github.com/Aadarsh225/Jarvis/commits"><img src="https://img.shields.io/github/commit-activity/t/Aadarsh225/Jarvis?label=commits&color=36BCF7" alt="Number of commits" /></a></p>
 </td>
 <td width="50%" valign="top">
 <h3>🔍 <a href="https://github.com/Aadarsh225/device-registry-audit-etl-pipeline">Device Registry ETL</a></h3>
 <p>Cleans device and audit data, builds one master table and validates it for reporting.</p>
 <p><code>Python</code> <code>Pandas</code> <code>Great Expectations</code></p>
+<p><a href="https://github.com/Aadarsh225/device-registry-audit-etl-pipeline/commits"><img src="https://img.shields.io/github/commit-activity/t/Aadarsh225/device-registry-audit-etl-pipeline?label=commits&color=36BCF7" alt="Number of commits" /></a></p>
 </td>
 </tr>
 </table>
@@ -84,7 +90,9 @@
 <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Aadarsh225&theme=tokyonight" alt="GitHub stats" />
 <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Aadarsh225&theme=tokyonight" alt="Top languages by repo" />
 
-<img src="https://streak-stats.demolab.com/?user=Aadarsh225&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" />
+<img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fstreak-stats.demolab.com%2F%3Fuser%3DAadarsh225%26type%3Djson&query=%24.totalContributions&label=Total%20contributions&style=for-the-badge&color=36BCF7&labelColor=1A1B27" alt="Total contributions" />
+<img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fstreak-stats.demolab.com%2F%3Fuser%3DAadarsh225%26type%3Djson&query=%24.currentStreak.length&label=Current%20streak&suffix=%20days&style=for-the-badge&color=36BCF7&labelColor=1A1B27" alt="Current streak" />
+<img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fstreak-stats.demolab.com%2F%3Fuser%3DAadarsh225%26type%3Djson&query=%24.longestStreak.length&label=Longest%20streak&suffix=%20days&style=for-the-badge&color=36BCF7&labelColor=1A1B27" alt="Longest streak" />
 
 <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Aadarsh225&theme=tokyo-night&hide_border=true&area=true" alt="Contribution activity graph" />
 
